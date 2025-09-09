@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/gradle/wrapper
+/local.properties
+/.kotlin
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+gradlew
+gradlew.bat
